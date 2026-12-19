@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────────────
+#  Air Quality AQI Prediction — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Web UI
+streamlit>=1.35.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Machine learning
+scikit-learn>=1.4.0
+
+# Visualisation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# PDF report generation
+reportlab>=4.1.0
+Pillow>=10.0.0
